@@ -1,17 +1,17 @@
 class Pishoo < Formula
   desc "modern, secure, QUIC-powered web/proxy engine"
-  version "0.9.5"
+  version "0.9.4"
   homepage "https://www.dhttp.net"
   license "Apache-2.0"
 
   on_arm do
-    url "https://download.dhttp.net/homebrew/stable/pishoo_0.9.5-aarch64-apple-darwin.tar.gz"
-    sha256 "305ebf7f0d797bbea535460876044ad91bdcf4336048237b291beb42993ab2fb"
+    url "https://download.dhttp.net/homebrew/stable/pishoo_0.9.4-aarch64-apple-darwin.tar.gz"
+    sha256 "60f821f49354e3977ff4c5c5b145dfe60ac499f89278d98e5ebc51f7b08721f3"
   end
 
   on_intel do
-    url "https://download.dhttp.net/homebrew/stable/pishoo_0.9.5-x86_64-apple-darwin.tar.gz"
-    sha256 "0a92fc3e2d8d2824270b38e9557eabf3ac8e6013d177c1042520855a545e2cf1"
+    url "https://download.dhttp.net/homebrew/stable/pishoo_0.9.4-x86_64-apple-darwin.tar.gz"
+    sha256 "223d05b39bae3cd25ffb7c6747ea3b6823e8712f5850e73e2ffd0c9a86dcfc64"
   end
 
   def install
