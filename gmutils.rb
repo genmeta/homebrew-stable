@@ -1,17 +1,17 @@
 class Gmutils < Formula
   desc "Genmeta Binary Utilities"
-  version "0.9.5"
+  version "0.9.6"
   homepage "https://www.dhttp.net"
   license "Apache-2.0"
 
   on_arm do
-    url "https://download.dhttp.net/homebrew/stable/gmutils-0.9.5-aarch64-apple-darwin.tar.gz"
-    sha256 "e146031329bf6ac640b15198df8ff6f5d7123374e53fbc41a97d85ef6724c8fe"
+    url "https://download.dhttp.net/homebrew/stable/gmutils-0.9.6-aarch64-apple-darwin.tar.gz"
+    sha256 "ea9ade9b3b8c97c44e3765134b6d295a9a68baafd88cad0cbde2e33f694d8b1a"
   end
 
   on_intel do
-    url "https://download.dhttp.net/homebrew/stable/gmutils-0.9.5-x86_64-apple-darwin.tar.gz"
-    sha256 "5234f1cf213f8cb9a30a9599cf30f718a510e64b2739b3b57d84c559bb5b5e22"
+    url "https://download.dhttp.net/homebrew/stable/gmutils-0.9.6-x86_64-apple-darwin.tar.gz"
+    sha256 "458b9ac829c5da102465dc6957216b7aef6140430ccf0d8b8d33add31aeb82df"
   end
 
   def install
